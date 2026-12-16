@@ -30,7 +30,7 @@ An independent software enterprise publishing open-source infrastructure, commun
 ### 🎲 Tabletop & Open-Licensed Content
 
 - **[thecrazygm.com](https://thecrazygm.com)** — A dedicated platform for tabletop RPG players and game masters featuring open rule systems, digital tools, and community resources built on open gaming licenses.
-- **[MithrilDestiny](https://www.patreon.com/mithrildestiny)** — Idle strategy and dynasty games built on open blockchain infrastructure, alongside Pathfinder 1e adventure modules where mechanics are transparent and player-owned.
+- **[MithrilDestiny](https://www.patreon.com/mithrildestiny)** — Worldbuilding whether through Pathfinder 1e adventure modules or Idle strategy and dynasty games built on open blockchain infrastructure.
 
 ### ⛓️ Blockchain Tooling & SaaS
 
